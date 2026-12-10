@@ -1,0 +1,76 @@
+[
+  [
+    "register-series",
+    {
+      "record_id": "s1",
+      "name": "城南地景",
+      "volumes": 4,
+      "language": "zh",
+      "status": "active"
+    }
+  ],
+  [
+    "register-edition",
+    {
+      "record_id": "e1",
+      "series_id": "s1",
+      "binding": "cloth",
+      "height": 240,
+      "print_year": 2024,
+      "status": "active"
+    }
+  ],
+  [
+    "register-edition",
+    {
+      "record_id": "e2",
+      "series_id": "s1",
+      "binding": "cloth",
+      "height": 240,
+      "print_year": 2025,
+      "status": "active"
+    }
+  ],
+  [
+    "receive-volume",
+    {
+      "record_id": "b1",
+      "edition_id": "e1",
+      "volume": 2,
+      "location": "west",
+      "quantity": 3,
+      "status": "sellable"
+    }
+  ],
+  [
+    "receive-volume",
+    {
+      "record_id": "b2",
+      "edition_id": "e2",
+      "volume": 4,
+      "location": "west",
+      "quantity": 3,
+      "status": "sellable"
+    }
+  ],
+  [
+    "bind-editions",
+    {
+      "record_id": "c1",
+      "base_id": "e1",
+      "candidate_id": "e2",
+      "condition": "matching",
+      "status": "allowed"
+    }
+  ],
+  [
+    "open-order",
+    {
+      "record_id": "o1",
+      "edition_id": "e1",
+      "missing": "2,4",
+      "requested": 2,
+      "location": "west"
+    }
+  ]
+]
